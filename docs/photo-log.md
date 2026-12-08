@@ -61,13 +61,20 @@ I lowered the assembled board into the case at an angle so its ports lined up wi
 <tr><td align="center" valign="top"><img src="../images/08-01-board-mounted-on-its-standoffs--cooler-c.jpg" height="160"><br><sub>Board mounted on its standoffs, cooler connected, ESD strap still clipped on</sub></td></tr>
 </table>
 
-## Step 9: First boot
+## Step 9: Installing the SSD and managing cables
+This case mounts a 2.5-inch drive on the back of the motherboard tray. I screwed the Patriot P210 to the tray, then connected a SATA data cable to one of the board's SATA ports and a SATA power lead from the power supply. Both connectors are L-shaped and keyed, so they only fit one way. I routed the power supply cables behind the tray and bundled the extra length with black cable ties in the space next to the power supply, which keeps airflow clear and lets the side panel close flat.
+
+<table>
+<tr><td align="center" valign="top"><img src="../images/09-01-ssd-on-the-back-of-the-tray-with-sata-da.jpg" height="160"><br><sub>SSD on the back of the tray with SATA data and power; cables routed behind the tray and the slack tied next to the Thermaltake Smart 500W (serials blurred)</sub></td></tr>
+</table>
+
+## Step 10: First boot
 With the power supply, storage and front-panel connections in place, the system powered on, passed POST, and booted from the installer into Windows 11 setup.
 
 <table>
-<tr><td align="center" valign="top"><img src="../images/09-01-rear-i-o-through-the-shield--usb--ps-2.jpg" height="160"><br><sub>Rear I/O through the shield: USB, PS/2, HDMI, DVI-D, VGA, Gigabit LAN, audio</sub></td></tr>
-<tr><td align="center" valign="top"><img src="../images/09-02-running-windows-11-setup-on-first-boot.jpg" height="160"><br><sub>Running Windows 11 setup on first boot</sub></td></tr>
+<tr><td align="center" valign="top"><img src="../images/10-01-rear-i-o-through-the-shield--usb--ps-2.jpg" height="160"><br><sub>Rear I/O through the shield: USB, PS/2, HDMI, DVI-D, VGA, Gigabit LAN, audio</sub></td></tr>
+<tr><td align="center" valign="top"><img src="../images/10-02-running-windows-11-setup-on-first-boot.jpg" height="160"><br><sub>Running Windows 11 setup on first boot</sub></td></tr>
 </table>
 
 ## Coming next
-*Photos of the SSD install and cable management.*
+*A photo of the BIOS screen.*

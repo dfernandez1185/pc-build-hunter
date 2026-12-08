@@ -1,6 +1,6 @@
 # Desktop Build From New Parts: AMD Ryzen Lab PC
 
-**Daniel Fernandez** · Aspiring Systems Administrator · [dferntech.com](https://dferntech.com) · [dfernandez.tech@gmail.com](mailto:dfernandez.tech@gmail.com) · [github.com/dfernandez1185](https://github.com/dfernandez1185)
+**Daniel Fernandez** · Aspiring Systems Administrator · [dferntech.com](https://dferntech.com) · [daniel@dferntech.com](mailto:daniel@dferntech.com) · [github.com/dfernandez1185](https://github.com/dfernandez1185)
 
 **Project type:** Coursework: Computer Technician / Networking Specialist program · **Date:** Fall 2026 · **Role:** Builder: parts research, assembly, testing, documentation · **Status:** In progress · board assembly done
 
@@ -26,8 +26,8 @@ As part of my computer technician course, each student builds a desktop from new
 | Cooler | AMD Wraith Stealth (stock, factory-applied thermal compound) |
 | Motherboard | ASRock B550M-HDV (micro-ATX, AM4, rev. 1.04): 2 DDR4 slots, 1 Hyper M.2, 4 SATA, HDMI/DVI-D/D-Sub |
 | Memory | Patriot Viper Steel 8GB DDR4-3200 CL16, 1.35 V (1 × 8GB) |
-| Storage | Patriot P210 256GB 2.5″ SATA SSD (install pending) |
-| Power supply | Thermaltake Smart Series 550 W, 80 Plus White |
+| Storage | Patriot P210 256GB 2.5″ SATA SSD, mounted on the back of the motherboard tray |
+| Power supply | Thermaltake Smart Series 500 W, 80 Plus White |
 | Case | Micro-ATX case with tempered-glass panels and 3 pre-installed ARGB fans (2 top, 1 rear exhaust); front USB-C, 2 × USB-A, audio |
 
 ## Compatibility checks (before building)
@@ -65,8 +65,8 @@ As part of my computer technician course, each student builds a desktop from new
 <table>
 <tr><td align="center" valign="top"><img src="images/01-02-contents--manual--driver-dvd--m-2-screw.jpg" height="170"><br><sub>Fig. 1 - Parts and accessories inventoried</sub></td><td align="center" valign="top"><img src="images/02-01-wrist-strap-on-and-clipped-to-the-board.jpg" height="170"><br><sub>Fig. 2 - ESD strap clipped to the board</sub></td></tr>
 <tr><td align="center" valign="top"><img src="images/03-02-module-fully-seated--latches-closed--ser.jpg" height="170"><br><sub>Fig. 3 - Memory seated</sub></td><td align="center" valign="top"><img src="images/04-01-empty-am4-socket--retention-lever-raised.jpg" height="170"><br><sub>Fig. 4 - AM4 socket, lever up</sub></td><td align="center" valign="top"><img src="images/04-03-cpu-seated--triangle-aligned--lever-down.jpg" height="170"><br><sub>Fig. 5 - CPU seated and locked</sub></td><td align="center" valign="top"><img src="images/05-02-cooler-base-with-factory-applied-thermal.jpg" height="170"><br><sub>Fig. 6 - Factory-applied thermal compound</sub></td></tr>
-<tr><td align="center" valign="top"><img src="images/07-01-i-o-shield-seated--viewed-from-outside.jpg" height="170"><br><sub>Fig. 7 - I/O shield seated</sub></td><td align="center" valign="top"><img src="images/08-01-board-mounted-on-its-standoffs--cooler-c.jpg" height="170"><br><sub>Fig. 8 - Board mounted in the case</sub></td><td align="center" valign="top"><img src="images/09-01-rear-i-o-through-the-shield--usb--ps-2.jpg" height="170"><br><sub>Fig. 9 - Finished rear I/O</sub></td></tr>
-<tr><td align="center" valign="top"><img src="images/09-02-running-windows-11-setup-on-first-boot.jpg" height="170"><br><sub>Fig. 10 - First boot into Windows 11 setup</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/07-01-i-o-shield-seated--viewed-from-outside.jpg" height="170"><br><sub>Fig. 7 - I/O shield seated</sub></td><td align="center" valign="top"><img src="images/08-01-board-mounted-on-its-standoffs--cooler-c.jpg" height="170"><br><sub>Fig. 8 - Board mounted in the case</sub></td><td align="center" valign="top"><img src="images/10-01-rear-i-o-through-the-shield--usb--ps-2.jpg" height="170"><br><sub>Fig. 9 - Finished rear I/O</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/10-02-running-windows-11-setup-on-first-boot.jpg" height="170"><br><sub>Fig. 10 - First boot into Windows 11 setup</sub></td></tr>
 </table>
 
 Full step-by-step photo log: [docs/photo-log.md](docs/photo-log.md)
@@ -79,6 +79,7 @@ Full step-by-step photo log: [docs/photo-log.md](docs/photo-log.md)
 | Cooler secure | Physical check | Mounted, fan cable on the CPU fan header | Pass |
 | I/O shield | Visual check | All ports line up with the shield cutouts | Pass |
 | POST | Power on | Passed on first boot | Pass |
+| Cable management | Visual check | Cables routed behind the tray; slack bundled with ties | Pass |
 | Boot from installer | Windows 11 setup | Setup started and detected the SSD | Pass |
 | BIOS version and memory speed | BIOS | Check BIOS version; enable XMP for DDR4-3200 | Pending |
 | Temperatures | BIOS hardware monitor | Idle CPU temperature and fan speed | Pending |
@@ -95,7 +96,7 @@ Full step-by-step photo log: [docs/photo-log.md](docs/photo-log.md)
 - Checking the CPU support list is essential: B550 boards didn't support Ryzen 3000 APUs at launch, and support came later from the board maker.
 
 ## Next steps
-- [ ] Add photos of the SSD install and cable management
+- [ ] Add a photo of the BIOS screen
 - [ ] Finish Windows 11 Pro setup per the class lab (partitioning, computer name, workgroup, updates)
 - [ ] In BIOS: record the BIOS version, enable XMP for DDR4-3200, and check idle temperatures
 - [ ] Run a stress test to check temperatures under load
